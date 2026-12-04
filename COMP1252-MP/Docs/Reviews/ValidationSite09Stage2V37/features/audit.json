@@ -1,0 +1,303 @@
+{
+  "schema_version": 37,
+  "protocol_sha256": "23e52906582ec59999c6d0223684f6f80770c9ec9182d756bbf59a0e531e2c52",
+  "execution_status": "completed",
+  "pair_id": "derived-site09-66a58879a1929d691a75",
+  "grid": {
+    "crs": "EPSG:32636",
+    "transform": [
+      10.0,
+      0.0,
+      621960.0,
+      0.0,
+      -10.0,
+      5564220.0
+    ],
+    "width": 64,
+    "height": 64,
+    "bounds": [
+      621960.0,
+      5563580.0,
+      622600.0,
+      5564220.0
+    ]
+  },
+  "control": {
+    "row": 2,
+    "col": 46,
+    "width": 12,
+    "height": 12,
+    "pixels": 144,
+    "bounds": [
+      622420.0,
+      5564080.0,
+      622540.0,
+      5564200.0
+    ],
+    "crs": "EPSG:32636",
+    "context_bounds": [
+      622400.0,
+      5564060.0,
+      622560.0,
+      5564220.0
+    ],
+    "context_width": 16,
+    "context_height": 16,
+    "context_pixels": 256,
+    "context_radius_pixels": 2,
+    "catalogue_exclusion_margin_metres": 20,
+    "control_class_status": "unreviewed",
+    "pixel_qa_status": "unassessed",
+    "independent_site": false,
+    "evaluation_approved": false
+  },
+  "architecture": {
+    "spatial_receptive_field_pixels": 5,
+    "context_radius_pixels": 2,
+    "parameter_count": 2545,
+    "global_context_operations": false,
+    "factory_sha256": "259f367ddc613b0095a93ddcf7b9ae8f0a14553fa4fc5fc28665c76ae6059995"
+  },
+  "channels": [
+    "pre_B02",
+    "pre_B03",
+    "pre_B04",
+    "pre_B08",
+    "pre_B8A",
+    "pre_B11",
+    "pre_B12",
+    "pre_NDVI",
+    "pre_NDMI",
+    "post_B02",
+    "post_B03",
+    "post_B04",
+    "post_B08",
+    "post_B8A",
+    "post_B11",
+    "post_B12",
+    "post_NDVI",
+    "post_NDMI",
+    "difference_B02",
+    "difference_B03",
+    "difference_B04",
+    "difference_B08",
+    "difference_B8A",
+    "difference_B11",
+    "difference_B12",
+    "difference_NDVI",
+    "difference_NDMI"
+  ],
+  "pairs": {
+    "target_endpoints": {
+      "pre_date": "2018-06-01",
+      "post_date": "2018-06-21",
+      "pre_scene_id": "S2A_MSIL1C_20180601T083651_N0206_R064_T36UXA_20180601T105454",
+      "post_scene_id": "S2A_MSIL1C_20180621T083651_N0206_R064_T36UXA_20180621T105649",
+      "feature_values_sha256": "9bbc2b3d2ff45c828293801ea6f8dfa5e0743910555cd027d7ca59e26112075c",
+      "feature_valid_sha256": "3431383721510cf1c211de027cf958c183e16db5fabb6b230eb284c85e196aa9",
+      "finite_crop_pixels": 4096,
+      "contexts": {
+        "target": {
+          "roi_pixels": 120,
+          "context_pixels": 289,
+          "full_context_inside_grid": true,
+          "dates": {
+            "pre": {
+              "roi_unusable_pixels": 0,
+              "context_unusable_pixels": 0,
+              "context_components": {
+                "cloud": 0,
+                "cloud_buffer": 0,
+                "shadow_risk": 0,
+                "haze_risk": 0,
+                "invalid": 0
+              }
+            },
+            "post": {
+              "roi_unusable_pixels": 0,
+              "context_unusable_pixels": 0,
+              "context_components": {
+                "cloud": 0,
+                "cloud_buffer": 0,
+                "shadow_risk": 0,
+                "haze_risk": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "invalid_or_nonfinite_context_pixels": 0,
+          "context_clear": true,
+          "nonfinite_by_channel": {
+            "pre_B02": 0,
+            "pre_B03": 0,
+            "pre_B04": 0,
+            "pre_B08": 0,
+            "pre_B8A": 0,
+            "pre_B11": 0,
+            "pre_B12": 0,
+            "pre_NDVI": 0,
+            "pre_NDMI": 0,
+            "post_B02": 0,
+            "post_B03": 0,
+            "post_B04": 0,
+            "post_B08": 0,
+            "post_B8A": 0,
+            "post_B11": 0,
+            "post_B12": 0,
+            "post_NDVI": 0,
+            "post_NDMI": 0,
+            "difference_B02": 0,
+            "difference_B03": 0,
+            "difference_B04": 0,
+            "difference_B08": 0,
+            "difference_B8A": 0,
+            "difference_B11": 0,
+            "difference_B12": 0,
+            "difference_NDVI": 0,
+            "difference_NDMI": 0
+          }
+        },
+        "eroded_interior": {
+          "roi_pixels": 49,
+          "context_pixels": 187,
+          "full_context_inside_grid": true,
+          "dates": {
+            "pre": {
+              "roi_unusable_pixels": 0,
+              "context_unusable_pixels": 0,
+              "context_components": {
+                "cloud": 0,
+                "cloud_buffer": 0,
+                "shadow_risk": 0,
+                "haze_risk": 0,
+                "invalid": 0
+              }
+            },
+            "post": {
+              "roi_unusable_pixels": 0,
+              "context_unusable_pixels": 0,
+              "context_components": {
+                "cloud": 0,
+                "cloud_buffer": 0,
+                "shadow_risk": 0,
+                "haze_risk": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "invalid_or_nonfinite_context_pixels": 0,
+          "context_clear": true,
+          "nonfinite_by_channel": {
+            "pre_B02": 0,
+            "pre_B03": 0,
+            "pre_B04": 0,
+            "pre_B08": 0,
+            "pre_B8A": 0,
+            "pre_B11": 0,
+            "pre_B12": 0,
+            "pre_NDVI": 0,
+            "pre_NDMI": 0,
+            "post_B02": 0,
+            "post_B03": 0,
+            "post_B04": 0,
+            "post_B08": 0,
+            "post_B8A": 0,
+            "post_B11": 0,
+            "post_B12": 0,
+            "post_NDVI": 0,
+            "post_NDMI": 0,
+            "difference_B02": 0,
+            "difference_B03": 0,
+            "difference_B04": 0,
+            "difference_B08": 0,
+            "difference_B8A": 0,
+            "difference_B11": 0,
+            "difference_B12": 0,
+            "difference_NDVI": 0,
+            "difference_NDMI": 0
+          }
+        },
+        "control": {
+          "roi_pixels": 144,
+          "context_pixels": 256,
+          "full_context_inside_grid": true,
+          "dates": {
+            "pre": {
+              "roi_unusable_pixels": 0,
+              "context_unusable_pixels": 0,
+              "context_components": {
+                "cloud": 0,
+                "cloud_buffer": 0,
+                "shadow_risk": 0,
+                "haze_risk": 0,
+                "invalid": 0
+              }
+            },
+            "post": {
+              "roi_unusable_pixels": 0,
+              "context_unusable_pixels": 0,
+              "context_components": {
+                "cloud": 0,
+                "cloud_buffer": 0,
+                "shadow_risk": 0,
+                "haze_risk": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "invalid_or_nonfinite_context_pixels": 0,
+          "context_clear": true,
+          "nonfinite_by_channel": {
+            "pre_B02": 0,
+            "pre_B03": 0,
+            "pre_B04": 0,
+            "pre_B08": 0,
+            "pre_B8A": 0,
+            "pre_B11": 0,
+            "pre_B12": 0,
+            "pre_NDVI": 0,
+            "pre_NDMI": 0,
+            "post_B02": 0,
+            "post_B03": 0,
+            "post_B04": 0,
+            "post_B08": 0,
+            "post_B8A": 0,
+            "post_B11": 0,
+            "post_B12": 0,
+            "post_NDVI": 0,
+            "post_NDMI": 0,
+            "difference_B02": 0,
+            "difference_B03": 0,
+            "difference_B04": 0,
+            "difference_B08": 0,
+            "difference_B8A": 0,
+            "difference_B11": 0,
+            "difference_B12": 0,
+            "difference_NDVI": 0,
+            "difference_NDMI": 0
+          }
+        }
+      },
+      "channels_checked": 27
+    }
+  },
+  "omitted_pairs": {
+    "control_baseline": "fixed_control_context_qa_gate"
+  },
+  "tensor_archive": {
+    "target_endpoints": {
+      "file": "target-endpoint-features.npz",
+      "sha256": "1b684ca1b8418ac45f66e907351f2687428998325d0071aa970ef6b39fbd5a1d",
+      "bytes": 296799
+    }
+  },
+  "feature_band_window_requests": 14,
+  "shared_observation_valid_pixels_compared": 0,
+  "all_27_channels_checked": false,
+  "target_inputs_complete": true,
+  "control_inputs_complete": false,
+  "control_class_status": "unknown",
+  "labels_approved": 0,
+  "validation_eligible": false,
+  "stage3_inputs_ready": false
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 37,
+  "protocol_sha256": "23e52906582ec59999c6d0223684f6f80770c9ec9182d756bbf59a0e531e2c52",
+  "execution_status": "completed",
+  "audit_sha256": "aa9cc341f18406bd892f6100f491d7946b033adbefd9b2e147a9a414150690d4",
+  "tensors_replayed": 1,
+  "quality_gated_omissions_verified": true,
+  "feature_metrics_replayed": true,
+  "feature_band_window_requests": 0,
+  "stage3_inputs_ready": false,
+  "all_27_channels_checked": false,
+  "labels_approved": 0
+}

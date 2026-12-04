@@ -5,7 +5,7 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
-Current V37 site-09 Sentinel-2 preparation:
+Latest V37 site-09 Sentinel-2 acquisition, QA and feature result:
 **`Docs/Handoffs/2026-12-04-site09-stage2.md`**.
 Completed V36 candidate selection for Stage 2:
 **`Docs/Handoffs/2026-11-27-stage1-site15-follow-up.md`**.
@@ -261,6 +261,15 @@ maps. Site-09 is nominated for Stage 2 using the fixed 1 and 21 June
 2018 Sentinel-2 pair. Use `result-v36.json` for the exact protocol and
 17 exposed groups. No native preflight, acquisition or approval is
 recorded at this checkpoint.
+
+V37 preflighted and downloaded all 174 files for the fixed 22 May,
+1 June and 21 June 2018 scenes. The June target pair passed automated
+QA, and all 27 channels passed the live and replayed feature checks.
+The 22 May observation flagged all 256 pixels in the alternate
+control context for cloud. Both June control contexts were clear.
+The joint Stage 3 shortlist is empty, with zero approved labels and
+no first-visible interval. Use the V37 handoff for the earlier-control
+follow-up and retain the June pair and control square.
 
 Use one nice +10 CPU worker, native/Torch threads 1, no GPU, unchanged
 `validate_sample.run_guarded`, 512 MiB RSS and 1.5 GiB available-system-memory

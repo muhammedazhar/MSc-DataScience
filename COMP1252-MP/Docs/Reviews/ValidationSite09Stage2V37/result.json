@@ -1,0 +1,81 @@
+{
+  "schema_version": 37,
+  "status": "stage_2_checks_complete_control_gate_failed",
+  "site_id": "site-09",
+  "protocol_sha256": "23e52906582ec59999c6d0223684f6f80770c9ec9182d756bbf59a0e531e2c52",
+  "group_id": "group-faa31cc6bc71cba37762",
+  "pair_id": "derived-site09-66a58879a1929d691a75",
+  "positive_pair": [
+    "2018-06-01",
+    "2018-06-21"
+  ],
+  "control_observations": {
+    "2018-05-22": {
+      "context_pixels": 256,
+      "cloud_pixels": 256,
+      "usable_pixels": 0,
+      "status": "flagged"
+    },
+    "2018-06-01": {
+      "context_pixels": 256,
+      "cloud_pixels": 0,
+      "usable_pixels": 256,
+      "status": "clear"
+    },
+    "2018-06-21": {
+      "context_pixels": 256,
+      "cloud_pixels": 0,
+      "usable_pixels": 256,
+      "status": "clear"
+    }
+  },
+  "published_asset_count": 174,
+  "published_payload_bytes": 1755002065,
+  "target_crop_usable_pixels": 4096,
+  "cumulative_target_usable_pixels": 141,
+  "target_feature_channels_verified": 27,
+  "target_feature_finite_crop_pixels": 4096,
+  "target_feature_context_pixels": {
+    "target": 289,
+    "eroded_interior": 187,
+    "control": 256
+  },
+  "feature_omissions": {
+    "control_baseline": "fixed_control_context_qa_gate"
+  },
+  "stage3_candidate_pair_ids": [],
+  "first_visible_interval": null,
+  "class_labels_approved": 0,
+  "forest_model_executions": 0,
+  "control_class_status": "unreviewed",
+  "next_task": "Search metadata for a compatible earlier observation of the frozen control while retaining both June scenes.",
+  "phase_metadata_sha256": {
+    "catalogue_import": "823f7dd7c3da3eda31fcfc3e69285e70e12e734524a6d0e0ad76f076467e426a",
+    "verified_preflight": "94920dcb685de475b37d9ff43c1378f6345a4446be21e4513d9c28cd97d238e0",
+    "lineage": "d4fefb09689008b85586999997fc4016ac5efa4f9fe7cf4138367e142415070e",
+    "screen": "b9aa374ef54683a3956d62b843f880cb9d3c723145e7e182711bbff5453c9538",
+    "screen_verification": "9d678bb21d58e23be2e0be5538713e97e1b3ce34765bd4a65760ff0d26186012",
+    "features": "9ae5a322a18f552681ff18c2c3fd158806f5b3ec3a8b08e702a8894988f389e8",
+    "feature_verification": "cb50752be5c1656521ac0699848e162f6473473035fdf3b9134b2b95fb76c732",
+    "preflight/2018-05-22": "7e0e3a86cd4b6583c399e06a7801f05e3719e8a37651667e3cea660934e200f7",
+    "publication/2018-05-22": "683c94a240c432ad5432d95673ee5bc8fd2422ebce2bb44b9d078c443a3fe4ac",
+    "preflight/2018-06-01": "64c39b6e780f03f8f88f4e7fd1da282c22455abf347746571c128b413d5bb12b",
+    "publication/2018-06-01": "a7bc614c3e70ba904adc8be2dc334343c532762fea88cfea3556437b4bea37b2",
+    "preflight/2018-06-21": "4f0f217bdb2aa83a40a571f3174088ccf4e801bf6c33346e0f490c882f5066c9",
+    "publication/2018-06-21": "60cf0fd7d91db12502cbf6c764b62582863e502721891114156006029c1025ec"
+  },
+  "live_qa_jp2_windows": 33,
+  "live_qa_cloud_calls": 3,
+  "live_feature_jp2_windows": 14,
+  "replay_original_jp2_windows": 0,
+  "regression": {
+    "tests_run": 394,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "successful": true,
+    "log_sha256": "7f7b693d8d4461d0a17d2b8a05b3398b5535cb75707d9a199bfa250ef99b6d33"
+  },
+  "peak_worker_rss_mib_including_tests": 365.81,
+  "minimum_available_gib_including_tests": 2.78
+}
