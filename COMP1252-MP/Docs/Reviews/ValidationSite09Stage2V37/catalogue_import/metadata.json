@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "command": "plan",
+  "source_kind": "archived_catalogue_import",
+  "artifact_sha256": {
+    "plan.json": "f4405ff3070a489864ec8baeeb716754f40c7d5dc547a42b5f95c60eba59279a"
+  }
+}

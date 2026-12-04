@@ -1,0 +1,242 @@
+{
+  "schema_version": 37,
+  "scope": "Native metadata and exact source pins for site-09 Stage 2.",
+  "site": {
+    "site_id": "site-09",
+    "event_id": "event-1ee8b8a224bc94cafa9c",
+    "group_id": "group-faa31cc6bc71cba37762",
+    "tile": "36UXA",
+    "annotation_date": "2018-06-21",
+    "annotation_flags": [],
+    "blockers": [],
+    "control_opportunity": {
+      "row": 2,
+      "col": 2,
+      "width": 16,
+      "height": 16,
+      "pixels": 256,
+      "bounds": [
+        621980.0,
+        5564040.0,
+        622140.0,
+        5564200.0
+      ],
+      "crs": "EPSG:32636",
+      "context_bounds": [
+        621960.0,
+        5564020.0,
+        622160.0,
+        5564220.0
+      ],
+      "context_width": 20,
+      "context_height": 20,
+      "context_pixels": 400,
+      "context_radius_pixels": 2,
+      "catalogue_exclusion_margin_metres": 20,
+      "control_class_status": "unreviewed",
+      "pixel_qa_status": "unassessed",
+      "independent_site": false,
+      "evaluation_approved": false
+    },
+    "anchor_pixels": 120,
+    "positive_target_pixels": 120,
+    "positive_interior_pixels": 49,
+    "anchor_two_pixel_context_inside_crop": true,
+    "positive_interior_sha256": "e97e67b715b189da40b3c7a119c3010c728140ddb4e068fd1c099e4cd1ebd64e",
+    "disposition": "eligible_outside_bounded_roster",
+    "split": "validation",
+    "grid": {
+      "crs": "EPSG:32636",
+      "transform": [
+        10.0,
+        0.0,
+        621960.0,
+        0.0,
+        -10.0,
+        5564220.0
+      ],
+      "width": 64,
+      "height": 64,
+      "bounds": [
+        621960.0,
+        5563580.0,
+        622600.0,
+        5564220.0
+      ]
+    },
+    "qa_context_bounds": [
+      620760.0,
+      5562380.0,
+      623800.0,
+      5565420.0
+    ],
+    "event_bounds": [
+      622242.2983201484,
+      5563786.049846521,
+      622356.3067749807,
+      5563981.481584423
+    ],
+    "frozen_group_footprint_bounds": [
+      621957.4465674693,
+      5563548.2900609495,
+      622637.4465674693,
+      5564228.2900609495
+    ],
+    "core_bounds_wgs84": [
+      34.70932494852343,
+      50.21168438582086,
+      34.7184972755251,
+      50.217570080381165
+    ],
+    "qa_context_bounds_wgs84": [
+      34.692132641068575,
+      50.20064697285176,
+      34.73570119706185,
+      50.22860402024805
+    ],
+    "comparison_start_inclusive": "2018-05-22",
+    "comparison_end_inclusive": "2018-07-01",
+    "reference_start_inclusive": "2018-05-22",
+    "reference_end_inclusive": "2018-08-05",
+    "post_date": "2018-06-21",
+    "post_date_role": "reference release anchor only",
+    "temporal_source_ids": [
+      "36UXA_time-dependent"
+    ],
+    "native_grid_scene_id": "S2A_MSIL1C_20180731T083601_N0206_R064_T36UXA_20180731T110233",
+    "native_grid_bounds": [
+      600000.0,
+      5490240.0,
+      709800.0,
+      5600040.0
+    ],
+    "context_event_ids": [
+      "event-1434a16a795aaeab7156",
+      "event-1ee8b8a224bc94cafa9c",
+      "event-817afc5378b7d771aceb"
+    ],
+    "prior_temporal_context_event_ids": [],
+    "eroded_support_pixels": 49
+  },
+  "control": {
+    "row": 2,
+    "col": 46,
+    "width": 12,
+    "height": 12,
+    "pixels": 144,
+    "bounds": [
+      622420.0,
+      5564080.0,
+      622540.0,
+      5564200.0
+    ],
+    "crs": "EPSG:32636",
+    "context_bounds": [
+      622400.0,
+      5564060.0,
+      622560.0,
+      5564220.0
+    ],
+    "context_width": 16,
+    "context_height": 16,
+    "context_pixels": 256,
+    "context_radius_pixels": 2,
+    "catalogue_exclusion_margin_metres": 20,
+    "control_class_status": "unreviewed",
+    "pixel_qa_status": "unassessed",
+    "independent_site": false,
+    "evaluation_approved": false
+  },
+  "positive_pair": [
+    "2018-06-01",
+    "2018-06-21"
+  ],
+  "control_observations": [
+    "2018-05-22",
+    "2018-06-01",
+    "2018-06-21"
+  ],
+  "roster": [
+    {
+      "date": "2018-05-22",
+      "scene_id": "S2A_MSIL1C_20180522T083601_N0206_R064_T36UXA_20180522T105656",
+      "item_id": "S2A_36UXA_20180522_0_L1C",
+      "item_sha256": "a1b9332af63bddf655cd56f367db69d50c2f9acc1cb6734c4eb3078df5c63c78",
+      "catalogue_cloud_percent": 40.5023,
+      "raw_page": {
+        "path": "Docs/Reviews/ValidationStage1SearchV35/sentinel/catalogue/site-09/raw/page-01.json",
+        "sha256": "4a62b696d7e8089241aeaf4036ac0dd0946ed361ccb19fc48be642f708254a6f"
+      },
+      "role": "earlier_control_observation"
+    },
+    {
+      "item_id": "S2A_36UXA_20180601_0_L1C",
+      "item_sha256": "88e295c5d4b859b6d087d68cbfee36a33a082cdbc4c22d8fa34deb6856ce0914",
+      "catalogue_time_utc": "2018-06-01T08:42:45.630000Z",
+      "raw_page": {
+        "path": "Docs/Reviews/ValidationStage1SearchV35/sentinel/catalogue/site-09/raw/page-01.json",
+        "sha256": "4a62b696d7e8089241aeaf4036ac0dd0946ed361ccb19fc48be642f708254a6f"
+      },
+      "date": "2018-06-01",
+      "scene_id": "S2A_MSIL1C_20180601T083651_N0206_R064_T36UXA_20180601T105454",
+      "role": "before_observation",
+      "catalogue_cloud_percent": 0
+    },
+    {
+      "item_id": "S2A_36UXA_20180621_0_L1C",
+      "item_sha256": "60358f382e934fcf6bca60d080bc8887df9de531de6bf4e0ee15dfb2daa2fc4e",
+      "catalogue_time_utc": "2018-06-21T08:36:46.458000Z",
+      "raw_page": {
+        "path": "Docs/Reviews/ValidationStage1SearchV35/sentinel/catalogue/site-09/raw/page-01.json",
+        "sha256": "4a62b696d7e8089241aeaf4036ac0dd0946ed361ccb19fc48be642f708254a6f"
+      },
+      "date": "2018-06-21",
+      "scene_id": "S2A_MSIL1C_20180621T083651_N0206_R064_T36UXA_20180621T105649",
+      "role": "after_observation",
+      "catalogue_cloud_percent": 0
+    }
+  ],
+  "catalogue_import_plan_sha256": "f4405ff3070a489864ec8baeeb716754f40c7d5dc547a42b5f95c60eba59279a",
+  "resources": {
+    "workers": 1,
+    "native_threads": 1,
+    "nice_increment": 10,
+    "gpu_used": false,
+    "worker_rss_mib": 512,
+    "available_memory_reserve_gib": 1.5,
+    "max_seconds_per_worker": 300
+  },
+  "request_cap_per_scene": 4,
+  "required_files_per_scene": 58,
+  "labels_approved": 0,
+  "input_sha256": {
+    "v36_result": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/result-v36.json",
+      "sha256": "852602b4ac56199ffdb8b91dea76a86b711f423b0ad2cbf1731b793539eec168"
+    },
+    "v36_integrity": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/final-integrity-v36.json",
+      "sha256": "afb9a4709e55586d41e1b254478d194f7f4d5518821cac65c1251276f1bed182"
+    },
+    "v35_sentinel": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/sentinel/sentinel.json",
+      "sha256": "6a3f84a8a0d9ff2d00ea66b4fd18c0e22f74ff84a35d70c3088c42b16fa4530c"
+    },
+    "catalogue_import_metadata": {
+      "path": "Docs/Reviews/ValidationSite09Stage2V37/catalogue_import/metadata.json",
+      "sha256": "823f7dd7c3da3eda31fcfc3e69285e70e12e734524a6d0e0ad76f076467e426a"
+    },
+    "download_entrypoint": {
+      "path": "Solutions/download.py",
+      "sha256": "2034ad34839755d1097cfcb7c8c16374240d431c850c065087f418b8bced45cb"
+    },
+    "native_parser": {
+      "path": "Solutions/bbox_sentinel_preflight.py",
+      "sha256": "bf96337fecc7d1f13f890e9c59f26fcdb5949dc01d34d020af28ceeda3f8c3eb"
+    },
+    "guard": {
+      "path": "Solutions/validate_sample.py",
+      "sha256": "475f641ed582af37eedc2ee9e94065e280202db08eb381441e1403c3eb001fba"
+    }
+  }
+}

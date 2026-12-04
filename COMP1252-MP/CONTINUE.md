@@ -5,6 +5,8 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
+Current V37 site-09 Sentinel-2 preparation:
+**`Docs/Handoffs/2026-12-04-site09-stage2.md`**.
 Completed V36 candidate selection for Stage 2:
 **`Docs/Handoffs/2026-11-27-stage1-site15-follow-up.md`**.
 V35 stage 1 search checkpoint:
