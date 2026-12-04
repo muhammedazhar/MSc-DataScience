@@ -213,6 +213,7 @@ Keys/
 !/Docs/Reviews/ValidationEarlierScreenV15/screen/masks/*.tif
 !/Docs/Reviews/Validation2019ScreenV27/screen/masks/*.tif
 !/Docs/Reviews/ValidationSite03ScreenV30/screen/masks/*.tif
+!/Docs/Reviews/ValidationSite09Stage2V37/screen/masks/*.tif
 /Datasets/ValidationPilot/
 /Datasets/.sentinel-2-downloads/
 /Datasets/.sentinel-2-acquisition.lock

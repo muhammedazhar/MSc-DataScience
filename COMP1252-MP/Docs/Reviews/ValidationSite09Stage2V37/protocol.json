@@ -1,0 +1,178 @@
+{
+  "schema_version": 37,
+  "fixed_site_id": "site-09",
+  "scope": "Bind the three exact SAFE scenes, check and replay frozen numeric QA, and audit the eligible 27-channel input stacks.",
+  "resources": {
+    "workers": 1,
+    "native_threads": 1,
+    "nice_increment": 10,
+    "gpu_used": false,
+    "worker_rss_mib": 512,
+    "available_memory_reserve_gib": 1.5,
+    "max_seconds_per_worker": 300
+  },
+  "limits": {
+    "observation_count": 3,
+    "source_jp2_windows": 33,
+    "cloud_classifier_calls": 3,
+    "feature_jp2_windows": 28
+  },
+  "visual_review_and_labels": false,
+  "source_files": {
+    "catalogue": {
+      "path": "Datasets/AnnotationAudit/v1/annotations_clean.geojson",
+      "sha256": "06a1090c8451d670929163ff7be067d63454cb1893a3e8cbee97519fbb69cbce"
+    },
+    "splits": {
+      "path": "Datasets/AnnotationAudit/v1/splits.json",
+      "sha256": "6c29ca5ab841dfe452ccccb1df826f1b2ae1613aea0cb9f463ab4302c5dd806d"
+    },
+    "pairs": {
+      "path": "Datasets/AnnotationAudit/v1/candidate_pairs.jsonl",
+      "sha256": "74d8d229470b4ef4aa968199768772fffd010aaab28f6d44775afb27c1601cd6"
+    },
+    "training_manifest": {
+      "path": "Datasets/CuratedPilot/v1/dataset/training_manifest.jsonl",
+      "sha256": "138713e6a0b57e5491015fe42438d1a5d1702c68c753289bf52abb5caf7949aa"
+    },
+    "v28_plan": {
+      "path": "Docs/Reviews/ValidationUnseenSitesV28/plan/plan.json",
+      "sha256": "ba49ec9165937064d787e9941a5609511d86cfa035ab006cb01dbe597aeaf07d"
+    },
+    "original_source_exclusions": {
+      "path": "Datasets/AnnotationAudit/v1/original_source_exclusions.jsonl",
+      "sha256": "468086811490610b73f4f32a97447e0ba6743131d303e0b0d78f9654af37865c"
+    },
+    "old_quality_summary": {
+      "path": "Datasets/PixelQA/v1/summary/metadata.json",
+      "sha256": "6f79faf30d815d0a504772a08b322da7d2e242764faefa0d6d47cebaf0208e4e"
+    },
+    "v24_screen": {
+      "path": "Docs/Reviews/ValidationFreshSourcesV24/screen/screen.json",
+      "sha256": "1205ccce1f38b2fca7a3624a227bf1a47bf49d6b345d4816aff526d0423c0dc8"
+    },
+    "v27_screen": {
+      "path": "Docs/Reviews/Validation2019ScreenV27/screen/screen.json",
+      "sha256": "518f0d72af9905b572049d206b366ab493d3bb8d1388ba0afda384a9354b1f18"
+    },
+    "v35_roster": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/roster/roster.json",
+      "sha256": "b9564b8c1e83dde0d8b38b2863f0ab311b932a26e9d9bb7bf07bbfb7ff5d4ed1"
+    },
+    "v36_optical_protocol": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/candidates/site-09/alternate-optical-v36/site-09.json",
+      "sha256": "b31d389331176171b665017ee0174223cc1f9441abc40176cb611e6e0efdf864"
+    },
+    "preflight_protocol": {
+      "path": "Docs/Reviews/ValidationSite09Stage2V37/preflight_protocol.json",
+      "sha256": "7fed2a14c5760b291af14222100bece76cdbb9be8fa3a0ae541a5147be21e2a8"
+    },
+    "acquisition_plan": {
+      "path": "Docs/Reviews/ValidationSite09Stage2V37/verified_preflight/acquisition_plan.json",
+      "sha256": "eca2eab032114c56e4dc22567711e2a9aade71f998582de037e504f9e31ecbec"
+    },
+    "verified_preflight_metadata": {
+      "path": "Docs/Reviews/ValidationSite09Stage2V37/verified_preflight/metadata.json",
+      "sha256": "94920dcb685de475b37d9ff43c1378f6345a4446be21e4513d9c28cd97d238e0"
+    },
+    "publication_2018-05-22": {
+      "path": "Docs/Reviews/ValidationSite09Stage2V37/publication/2018-05-22/metadata.json",
+      "sha256": "683c94a240c432ad5432d95673ee5bc8fd2422ebce2bb44b9d078c443a3fe4ac"
+    },
+    "publication_2018-06-01": {
+      "path": "Docs/Reviews/ValidationSite09Stage2V37/publication/2018-06-01/metadata.json",
+      "sha256": "a7bc614c3e70ba904adc8be2dc334343c532762fea88cfea3556437b4bea37b2"
+    },
+    "publication_2018-06-21": {
+      "path": "Docs/Reviews/ValidationSite09Stage2V37/publication/2018-06-21/metadata.json",
+      "sha256": "60cf0fd7d91db12502cbf6c764b62582863e502721891114156006029c1025ec"
+    }
+  },
+  "frozen_implementation_sha256": {
+    "Solutions/acquire_earlier_validation_sources.py": "c76e69b0c12a47324cade08e8c7c4c1ca594ba7b3f6732bdd88f4d958a9564af",
+    "Solutions/acquire_fresh_validation_sources.py": "54f416b878a6a0689a00647ff47d04e3636343b12114d7730939d9f63255d074",
+    "Solutions/acquire_persistence_source.py": "06e86cfdf8460f504f5f7250825285fd974e0a97e5884cdb91ffbc40303d46d9",
+    "Solutions/acquire_remaining_validation_sources.py": "149117feb5dad69dbce53806661696d6f8611fa87f99e1df3936cfc64bf2c0ac",
+    "Solutions/adapt_validation_scenes.py": "c1d7d8354efd6ae11798a49a3dc717707f1f51f46d71db250ba42b07938d72b8",
+    "Solutions/annotation_scene_inventory.py": "5c35020ccf12f5e5f689c1f7130d64d9cabd5e6e3e04cdede291c9a912688318",
+    "Solutions/assess_pixel_quality.py": "4e0b77922cd478322912cb4116801502ec13bdcb740fc7696a1010e94fbd535f",
+    "Solutions/audit_annotations.py": "062d426458c62da070b4e433ec0340e84bc525e425a16d61e856d9b4564547c4",
+    "Solutions/audit_area_b_inputs.py": "b349a2f589ae6bcb7cf98d987790fb6f2820b9921df908f799b6a952d068316d",
+    "Solutions/audit_validation_catalogue.py": "0ac1c09f7db1c1ad442c5e85f6a068b2e9beebcfa9e86ba9cb6835746b28b1bd",
+    "Solutions/audit_validation_context.py": "894d676e8ad728505a2d31db9c971e0910fc258f469b806a392747f362bc3c42",
+    "Solutions/audit_validation_coverage.py": "011417f1e207414d0b39b218459a555c0c4a92703be31b3eaf6dfd0f6bd425b9",
+    "Solutions/audit_validation_geometry.py": "1d0e3f5ffc3d755c1f53a5c1eafa36d5af7336cb51826508efc4e5b2fe7fe2ee",
+    "Solutions/audit_validation_support_pool.py": "27bebf952e323708b28e9cf9772fdb516dbeea934e2fe7e44802e88e0ba1e508",
+    "Solutions/audit_validation_unscreened.py": "e0b1d5fa6bd4e1f6c67f3fbd294d00772c1242625cbaac134118f47d5a906d6e",
+    "Solutions/bbox_sentinel_preflight.py": "bf96337fecc7d1f13f890e9c59f26fcdb5949dc01d34d020af28ceeda3f8c3eb",
+    "Solutions/bbox_sentinel_transfer.py": "76176e6d19668dc4d33cd3c7ed0216ba0112c3cf733a3ac072cb3739406ca13a",
+    "Solutions/build_curated_pilot.py": "302c6fb3aedd13facaf0f83abcb3c234f4ff1b2257d303ce7b5cdc5cd470cc4c",
+    "Solutions/check_persistence_observations.py": "2756867402d83eda0e3989ae9567b422d96314583f79f4b8679c5c7da97fc55a",
+    "Solutions/complete_validation_qa_inputs.py": "1cfc377410f8faf10cc9cd56218a64eb2dbdfd7070355dbb08ab3d5f32d97f9d",
+    "Solutions/curated_pilot_exports.py": "caf67918894fa13ad62c3f9e6b8aad58ac69c414e999df9a988901d2166a9958",
+    "Solutions/curated_pilot_review.py": "222bfc332959d2e597644d881ea295b43a29d08606ce8326750e3dd2176e918f",
+    "Solutions/diagnose_pilot_overfit.py": "e190a95b153498df138bb000d9edbf2dcab5c3b14058391e0a8e1a234637f27b",
+    "Solutions/download.py": "2034ad34839755d1097cfcb7c8c16374240d431c850c065087f418b8bced45cb",
+    "Solutions/ingest_validation_scenes.py": "0f368c5d9b63048ccc689838cd21cedc44a6aa55b15ebfc4e5ae4af3dd42cb01",
+    "Solutions/inventory_2019_reference_sources.py": "5123e823b2ccba80b84655c319b1c1558db02743dbf9a596901a879ea1eab990",
+    "Solutions/inventory_2019_validation_sources.py": "6479f4e8dbeb74430eee27f3dc3b8ad8a8d8859530c587adb1c1d469d0945c06",
+    "Solutions/inventory_earlier_validation_sources.py": "91ed9c71e8fc39699801a76f088197b775301477a66d8baac867c5b6971fee1b",
+    "Solutions/inventory_fresh_validation_sources.py": "de92a5254500b1a60e02a96f7179b839d938c4b8b5526a8e7cab99f84bf03810",
+    "Solutions/pilot_dataset.py": "bb0e58cfb61ac8980d77ed0cc88f99266fa1c35fe1aba5a19780cef4e53af7b7",
+    "Solutions/pilot_objectives.py": "bccfd912cfdafcd7a04df1fb997b05627a995b5f89496241508e00dc97430d61",
+    "Solutions/pilot_overfit_worker.py": "2da2fc63c99f9ca4533e6d22061870301a7d8985d827621dae7ae96cf480bb4c",
+    "Solutions/pilot_pixel_objective.py": "6020e42610e7e371000a2667958ddb3a8ce1acbe5a2ff7b3c721bfb27b1a1599",
+    "Solutions/pixelqa_masks.py": "cdbac7d70b94cc2043cbfa94a8201a232320b634c7c23d987b33f3948617897f",
+    "Solutions/pixelqa_scene_metadata.py": "4d783446400c33f2bfb9d6e8730d3ab8e5178d35559a39cf714735384d542b72",
+    "Solutions/plan_fresh_validation_sources.py": "7c11f41c323e575d2bfdec180650d1d627928996e455dd2b3b787309555931f1",
+    "Solutions/plan_site03_qa.py": "d128f2adb643167dc5f15aee052949cb4685254120ecd5c214c41a4636eb4855",
+    "Solutions/plan_unseen_validation_sites.py": "720b6d016ce432b541378ff76b47721a8641dc7086f08621ed7b0234e6b562ae",
+    "Solutions/preflight_2019_validation_sources.py": "83923aa78bd33e8dd4dce9c4ec28d121db267f1df2e98f165efc86b99afcbf63",
+    "Solutions/preflight_earlier_validation_metadata.py": "116fddb8966ed5d95f4c8f5b9a42f4fac7e1240d442a3f55dd140b213f2d0980",
+    "Solutions/preflight_fresh_validation_sources.py": "2efeccb803b7539f0a6e927497b72cdf83888df15ec1abf41618c5c7e2237edc",
+    "Solutions/preflight_persistence_source.py": "3472c511666664968c1899e10fb789fdda6a09c6b9c51ff5a388e0cccaeb71dc",
+    "Solutions/preflight_remaining_validation_metadata.py": "fff6c583871279d65ea91cc7f2b719396d58574923422031d59fc5c2e9c90c5c",
+    "Solutions/prepare_area_b_controls.py": "66a3c77e213aa01a529e48247ed39f53b0db738fb3669844ac2d87c7304d3421",
+    "Solutions/prepare_curated_pilot.py": "1a8d5ec426bd657cd0eb7f1ed2e08c125f8a9f879aad799c395168536e777f82",
+    "Solutions/prepare_july_visual_review.py": "6650036b87ecfa8f7eaeb2820746cfeb203b6fbe0def06c1bf68bf2e3aa30568",
+    "Solutions/prepare_validation_manual.py": "dc8e008ae86705fb45b6b04cb3b7d3cdc220f17416271e1efc9a57b7020d6919",
+    "Solutions/prepare_validation_review.py": "239f42dba0086c5dc1d8cae7ff448df44b6d4b85c76008ed94d220a1e46ace1d",
+    "Solutions/reviewed_pilot_worker.py": "7e826d6f4cb3d9ed9d2c32e23838c479926261284a274879a2989dc78df43252",
+    "Solutions/run_pilot_checks.py": "9f76cd6c4dd8ceb956102d503e9069c89f63f1ac5a481515391e9393598adceb",
+    "Solutions/run_site03_input_check.py": "d5def9bda99028dd37aa9bfcd6438f7ce903b74576612b1b9c73f5ba8782e8f3",
+    "Solutions/run_site03_quality.py": "3c7fd9f4b8712a169172a87bd2b9b3f4d4664d58b9e3f9c6f4c56799be7d269e",
+    "Solutions/screen_2019_validation.py": "216024e2e8e5dd6c3706ac88092b3ba523b0c0959f70753d61bca9144f60804b",
+    "Solutions/screen_earlier_validation.py": "fea7a7c54c89b431638d3ab236f9f1dcda679c72bc37ad685ea785faa3718474",
+    "Solutions/screen_fresh_validation_sources.py": "784f5affa189e504696cdf1b9352df08b1a90a65178cc3e48ebe3ab484ee729c",
+    "Solutions/screen_remaining_validation.py": "05feda4b7778b2adb6e864e09d33bacb918978c1dd94786a654c57e626f58d21",
+    "Solutions/screen_repaired_validation.py": "f1ff3da38a77c1af85c6fc51eeadbcace3e4ec7011438ba137aab991de070e9b",
+    "Solutions/screen_site03_quality.py": "d2fdc3dca895b0f775a8dc238da4da1ad276b26ace37522828c48f512972a111",
+    "Solutions/select_validation_cases.py": "0a137b5a343e21a1e6daf10ba21abf10d1efc69eee36f77761ee30b3e0689ca7",
+    "Solutions/train_pilot_baseline.py": "259f367ddc613b0095a93ddcf7b9ae8f0a14553fa4fc5fc28665c76ae6059995",
+    "Solutions/train_reviewed_pilot.py": "389ecb205b7fa91624964c6eb030352827001b0b38b74b7c12e30c833ec24813",
+    "Solutions/validate_sample.py": "475f641ed582af37eedc2ee9e94065e280202db08eb381441e1403c3eb001fba",
+    "Solutions/validation_context_worker.py": "5bc30e1023679bee956430be92544f709257d0b07202e1e19736378430a707a8",
+    "Solutions/validation_review.py": "b73853c8ac3229aad82e1b1e11b50395d51ca80d9ed486c30015320919777f62",
+    "Solutions/verify_curated_pilot.py": "12f27b43a15d26e7bd3fc6c3df9363ed9b5b1eb3e017a2665548d1895830e8df",
+    "Solutions/verify_persistence_preflight.py": "00d44a6afac68195a9e3faf5e1e82f0be2e0df311a7c155688958245a0dc7b26",
+    "Solutions/verify_pixel_pilot.py": "f6684643e4ea536b69a48a2da00581b9644e408e27715b0645c7fbc84a611c97",
+    "Solutions/verify_validation_context.py": "f36b39950c336bd6cae6601f4281c9137f8de8c0424b2a67142f4cccd2450c39",
+    "Solutions/verify_validation_dataset.py": "785f5cea93311196070f71160a63680bd49d629758a91f5bdec3bdbf4bdf1f22",
+    "Solutions/verify_validation_manual.py": "7d36cd810a036ee31a8c426d278ddc93601746230bf258c7ae5587a210cf374b",
+    "Solutions/verify_validation_support_pool.py": "b4a398da0a44f264520992aa8d0b8708e9281516abc56d22353aac86a4ed8a80",
+    "Tests/test_earlier_metadata_preflight.py": "5760e9de621160982f08b435c07329f5bb6b2a2335f71945e592835834f3178b",
+    "Tests/test_earlier_pair_qa.py": "fa90cd8817ec42b90075a10f7729801565b6d23e9b0731f777f9aa9b69790a2f",
+    "Tests/test_earlier_source_acquisition.py": "21ad862912dcaec4ffd83d6f086a836f80d6ae3453ef660091f92710c1db2d6a",
+    "Tests/test_earlier_validation_inventory.py": "957342284de3c122ce84cb229ac1d0c324f76254d7084cdc4c5bb57013a32c77",
+    "Tests/test_remaining_metadata_preflight.py": "b6f22a11917b17ceb7fb557e0f65449b3c89149783eca22bd3ddf2170aad0c6e",
+    "Tests/test_remaining_pair_qa.py": "78c0e9b02ee5c43dd3bd849595f19e476704e2a23c08f37a3da4ffcd8e8e5e09",
+    "Tests/test_remaining_source_acquisition.py": "aa78f051a99b3edbdd6e191b50c2c590fbc71d7457543e1a919ef4479369f4fa"
+  },
+  "implementation_sha256": {
+    "Solutions/bind_site09_publications.py": "47df72fd8f664a0bbf0d3bd9fcb8437b3e22ccc3800b1d1a0fb4d2c267a092fa",
+    "Solutions/plan_site09_stage2.py": "381abbb170829ebc10c5f47f16b981c7f11d29d968b06f6858f5d6b6465ed62e",
+    "Solutions/screen_site09_stage2.py": "aca4cedaebd4ad76866d7cfa3d999f1a285e457eb35928c74273896b102a71e7",
+    "Solutions/check_site09_stage2_features.py": "7167a60917d86d72686adbe2031131c0ca393882a846a0876e307d5cab48dee8",
+    "Solutions/run_site09_stage2.py": "136fcf58f5a78194b850e41ebc26f133790e6aeb19950233a5d2e0ed1ec9a0a6"
+  }
+}
