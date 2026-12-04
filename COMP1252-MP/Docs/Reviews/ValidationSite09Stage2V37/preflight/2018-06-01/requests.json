@@ -1,0 +1,113 @@
+{
+  "provider": [
+    {
+      "method": "GET",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/?list-type=2&prefix=tiles%2F36%2FU%2FXA%2F2018%2F6%2F1%2F0%2F&max-keys=300",
+      "request_headers": {
+        "Accept-Encoding": "identity",
+        "User-Agent": "COMP1252-source-metadata/13"
+      },
+      "artifact": "raw/listing.xml",
+      "status": 200,
+      "response_headers": {
+        "x-amz-id-2": "biNVT1zkiHcx11tztmAOMY6FRgKy+XWUhD+jQy1LV/ePt2aBX/t8MtRH1Jxn3cTdvlLWZWEs+Fs=",
+        "x-amz-request-id": "JFKXT5DZ3W80PFFN",
+        "Server": "AmazonS3",
+        "Date": "Fri, 04 Dec 2026 21:33:02 GMT",
+        "x-amz-bucket-region": "eu-central-1",
+        "Content-Type": "application/xml",
+        "Transfer-Encoding": "chunked",
+        "Connection": "close"
+      },
+      "bytes": 25243,
+      "sha256": "3a65e9bd9339afa131b449daa3a5cf4622bc70fb508e9f133c9a76aeed80e708",
+      "verified": true
+    },
+    {
+      "method": "HEAD",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/products/2018/6/1/S2A_MSIL1C_20180601T083651_N0206_R064_T36UXA_20180601T105454/metadata.xml",
+      "request_headers": {
+        "Accept-Encoding": "identity",
+        "User-Agent": "COMP1252-source-metadata/13"
+      },
+      "artifact": null,
+      "status": 200,
+      "response_headers": {
+        "x-amz-id-2": "J3g9n9m6c9QU58UEEFDgJg1OFieXHgsfpDhgJ5tl1zr05bL6TaVEYnLRheyFur5bj+Wm/g5tJzc=",
+        "x-amz-request-id": "JFKG22V5Q8B4R67B",
+        "Server": "AmazonS3",
+        "Date": "Fri, 04 Dec 2026 21:33:02 GMT",
+        "Last-Modified": "Sat, 02 Jun 2018 03:51:09 GMT",
+        "ETag": "\"29d6ae6508771217f7838e915348c161\"",
+        "Accept-Ranges": "bytes",
+        "Content-Length": "44296",
+        "Content-Type": "application/xml",
+        "Connection": "close"
+      },
+      "pin": {
+        "size": 44296,
+        "etag": "\"29d6ae6508771217f7838e915348c161\""
+      },
+      "verified": true
+    },
+    {
+      "method": "GET",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/products/2018/6/1/S2A_MSIL1C_20180601T083651_N0206_R064_T36UXA_20180601T105454/metadata.xml",
+      "request_headers": {
+        "Accept-Encoding": "identity",
+        "User-Agent": "COMP1252-source-metadata/13",
+        "If-Match": "\"29d6ae6508771217f7838e915348c161\""
+      },
+      "artifact": "raw/product.xml",
+      "status": 200,
+      "response_headers": {
+        "x-amz-id-2": "KfYn5KkJVBwYvGVbzTW9N8Hb8c/WXQanJP1H4gcX5yHbyMi7Iegn8id42MuBO6tjLiPDvsW02CA=",
+        "x-amz-request-id": "JFKZY35NVRY0ZN13",
+        "Server": "AmazonS3",
+        "Date": "Fri, 04 Dec 2026 21:33:02 GMT",
+        "Last-Modified": "Sat, 02 Jun 2018 03:51:09 GMT",
+        "ETag": "\"29d6ae6508771217f7838e915348c161\"",
+        "Accept-Ranges": "bytes",
+        "Content-Type": "application/xml",
+        "Content-Length": "44296",
+        "Connection": "close"
+      },
+      "bytes": 44296,
+      "sha256": "f504939abe285fdb3d28d7bf383edbb4c7dbb29cd4da8ef60201affc819d0018",
+      "md5": "29d6ae6508771217f7838e915348c161",
+      "if_match_verified": true,
+      "content_length_verified": true,
+      "verified": true
+    },
+    {
+      "method": "GET",
+      "url": "https://sentinel-s2-l1c.s3.amazonaws.com/tiles/36/U/XA/2018/6/1/0/metadata.xml",
+      "request_headers": {
+        "Accept-Encoding": "identity",
+        "User-Agent": "COMP1252-source-metadata/13",
+        "If-Match": "\"e23520230637dbc3d80cb3b32629cfde\""
+      },
+      "artifact": "raw/tile.xml",
+      "status": 200,
+      "response_headers": {
+        "x-amz-id-2": "pWGH0U8DBE16JV6RLkixmgSxZuVNt1ihdhWowSC+Ucr+gj2mlZ28mSSTG3UbWtRNOEk3qxnrjIA=",
+        "x-amz-request-id": "6T7AR6QA8XX7Z9PH",
+        "Server": "AmazonS3",
+        "Date": "Fri, 04 Dec 2026 21:33:03 GMT",
+        "Last-Modified": "Sat, 02 Jun 2018 03:51:09 GMT",
+        "ETag": "\"e23520230637dbc3d80cb3b32629cfde\"",
+        "x-amz-storage-class": "INTELLIGENT_TIERING",
+        "Accept-Ranges": "bytes",
+        "Content-Type": "application/xml",
+        "Content-Length": "551604",
+        "Connection": "close"
+      },
+      "bytes": 551604,
+      "sha256": "cf879a33a0fe39a402e67445cb2e6948922f08457068c207d8ef8393c909864e",
+      "md5": "e23520230637dbc3d80cb3b32629cfde",
+      "if_match_verified": true,
+      "content_length_verified": true,
+      "verified": true
+    }
+  ]
+}

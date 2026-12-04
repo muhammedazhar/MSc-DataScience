@@ -1,0 +1,55 @@
+{
+  "schema_version": 37,
+  "resources": {
+    "workers": 1,
+    "native_threads": 1,
+    "nice_increment": 10,
+    "gpu_used": false,
+    "worker_rss_mib": 512,
+    "available_memory_reserve_gib": 1.5,
+    "max_seconds_per_worker": 300
+  },
+  "scope": "Offline replay of three exact preflights and narrow site-09 June 21 native timing reconciliation.",
+  "input_sha256": {
+    "original_stage_2_protocol": {
+      "path": "Docs/Reviews/ValidationSite09Stage2V37/preflight_protocol.json",
+      "sha256": "7fed2a14c5760b291af14222100bece76cdbb9be8fa3a0ae541a5147be21e2a8"
+    },
+    "imported_catalogue": {
+      "path": "Docs/Reviews/ValidationSite09Stage2V37/catalogue_import/plan.json",
+      "sha256": "f4405ff3070a489864ec8baeeb716754f40c7d5dc547a42b5f95c60eba59279a"
+    },
+    "implementation": {
+      "path": "Solutions/verify_site09_native_preflight.py",
+      "sha256": "27753235851a90881107b2c13d86ea7542b815c02d47f4da01c40cea5c6465ae"
+    },
+    "r064_metadata_parser": {
+      "path": "Solutions/preflight_fresh_validation_sources.py",
+      "sha256": "2efeccb803b7539f0a6e927497b72cdf83888df15ec1abf41618c5c7e2237edc"
+    },
+    "strict_metadata_parser": {
+      "path": "Solutions/bbox_sentinel_preflight.py",
+      "sha256": "bf96337fecc7d1f13f890e9c59f26fcdb5949dc01d34d020af28ceeda3f8c3eb"
+    },
+    "transfer": {
+      "path": "Solutions/bbox_sentinel_transfer.py",
+      "sha256": "76176e6d19668dc4d33cd3c7ed0216ba0112c3cf733a3ac072cb3739406ca13a"
+    },
+    "guard": {
+      "path": "Solutions/validate_sample.py",
+      "sha256": "475f641ed582af37eedc2ee9e94065e280202db08eb381441e1403c3eb001fba"
+    },
+    "native_metadata_2018-05-22": {
+      "path": "Docs/Reviews/ValidationSite09Stage2V37/preflight/2018-05-22/metadata.json",
+      "sha256": "7e0e3a86cd4b6583c399e06a7801f05e3719e8a37651667e3cea660934e200f7"
+    },
+    "native_metadata_2018-06-01": {
+      "path": "Docs/Reviews/ValidationSite09Stage2V37/preflight/2018-06-01/metadata.json",
+      "sha256": "64c39b6e780f03f8f88f4e7fd1da282c22455abf347746571c128b413d5bb12b"
+    },
+    "native_metadata_2018-06-21": {
+      "path": "Docs/Reviews/ValidationSite09Stage2V37/preflight/2018-06-21/metadata.json",
+      "sha256": "4f0f217bdb2aa83a40a571f3174088ccf4e801bf6c33346e0f490c882f5066c9"
+    }
+  }
+}

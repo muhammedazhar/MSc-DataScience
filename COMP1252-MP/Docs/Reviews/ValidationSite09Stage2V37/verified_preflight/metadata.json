@@ -1,0 +1,33 @@
+{
+  "schema_version": 37,
+  "execution_status": "completed",
+  "protocol_sha256": "6644b7e81a9e7b0bf1cb4af298c5b264d1b0bda53f9ca450f5484dcfdfa18d33",
+  "artifact_sha256": {
+    "acquisition_plan.json": "eca2eab032114c56e4dc22567711e2a9aade71f998582de037e504f9e31ecbec",
+    "recovered/2018-06-21/catalogue_item.json": "e15a2c5d140ac0cc4eeceb31a3418541a11bb28a505699f2e3ba864d5fc5f800",
+    "recovered/2018-06-21/metadata.json": "60aba8b1a2fa6267c4e2ca80f0a924d8cc11cf7ea4ab79d576fd59cb29c187ab",
+    "recovered/2018-06-21/preflight.json": "e0d1bd662e54c4f45f78b8b0e82e6bd23131128c9b618da36172080b8e228247",
+    "recovered/2018-06-21/raw/listing.xml": "8a2df54c7a461cc5973e45bd3cfa7ae3da5dd2a85b96622b85153136fd3a8c1f",
+    "recovered/2018-06-21/raw/product.xml": "95f3648da913597be54925e33390286c56b90aec637f2aeab979cd7b9022ebde",
+    "recovered/2018-06-21/raw/tile.xml": "6a94da47a089f82b55106f140d4df1857b11ae3b82f17949a270977e295d86ef",
+    "recovered/2018-06-21/requests.json": "33167136d26644fb294865702a69bc62a9ffa69b6db870dc60e1f9e01d6b1d8b"
+  },
+  "resources": {
+    "logical_cpu_count": 11,
+    "machine_ram_gib": 18.0,
+    "worker_peak_rss_mib_sampled": 56.2,
+    "worker_high_water_rss_mib": 59.45,
+    "minimum_available_gib_sampled": 3.47,
+    "elapsed_seconds": 0.51,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 0,
+    "warp_memory_mib": 0,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}

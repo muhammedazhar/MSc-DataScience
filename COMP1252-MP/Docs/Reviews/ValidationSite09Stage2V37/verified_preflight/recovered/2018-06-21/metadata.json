@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "command": "preflight",
+  "satellite_pixel_reads": 0,
+  "source_kind": "verified_archived_native_metadata",
+  "source_receipt_sha256": "4f0f217bdb2aa83a40a571f3174088ccf4e801bf6c33346e0f490c882f5066c9",
+  "artifact_sha256": {
+    "catalogue_item.json": "e15a2c5d140ac0cc4eeceb31a3418541a11bb28a505699f2e3ba864d5fc5f800",
+    "preflight.json": "e0d1bd662e54c4f45f78b8b0e82e6bd23131128c9b618da36172080b8e228247",
+    "raw/listing.xml": "8a2df54c7a461cc5973e45bd3cfa7ae3da5dd2a85b96622b85153136fd3a8c1f",
+    "raw/product.xml": "95f3648da913597be54925e33390286c56b90aec637f2aeab979cd7b9022ebde",
+    "raw/tile.xml": "6a94da47a089f82b55106f140d4df1857b11ae3b82f17949a270977e295d86ef",
+    "requests.json": "33167136d26644fb294865702a69bc62a9ffa69b6db870dc60e1f9e01d6b1d8b"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "item_id": "S2A_36UXA_20180621_0_L1C",
+  "scene_id": "S2A_MSIL1C_20180621T083651_N0206_R064_T36UXA_20180621T105649",
+  "acquisition_date": "2018-06-21",
+  "tile": "36UXA",
+  "processing_baseline": "02.06",
+  "relative_orbit": 64,
+  "sequence": "0",
+  "tile_prefix": "tiles/36/U/XA/2018/6/21/0/",
+  "product_key": "products/2018/6/21/S2A_MSIL1C_20180621T083651_N0206_R064_T36UXA_20180621T105649/metadata.xml",
+  "raw_item_sha256": "60358f382e934fcf6bca60d080bc8887df9de531de6bf4e0ee15dfb2daa2fc4e",
+  "plots": [
+    {
+      "code": "site-09-core",
+      "status": "original held-out crop",
+      "bbox": [
+        34.70932494852343,
+        50.21168438582086,
+        34.7184972755251,
+        50.217570080381165
+      ]
+    },
+    {
+      "code": "site-09-qa-context",
+      "status": "full QA source margin",
+      "bbox": [
+        34.692132641068575,
+        50.20064697285176,
+        34.73570119706185,
+        50.22860402024805
+      ]
+    }
+  ],
+  "status": "blocked_metadata_preflight",
+  "issues": [
+    "ValueError: Product, tile, catalogue identity, generation or acquisition day differs"
+  ],
+  "assets": [],
+  "measured_payload_bytes": null,
+  "plan_sha256": "f4405ff3070a489864ec8baeeb716754f40c7d5dc547a42b5f95c60eba59279a"
+}

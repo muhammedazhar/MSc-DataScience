@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "command": "preflight",
+  "artifact_sha256": {
+    "catalogue_item.json": "d46749e4db47a489be729fd294dffd8dca42b40095842686c668808712f57e2e",
+    "preflight.json": "9d609d3d851c56e21d66da861956fdcaf4fda024084b437c4fbffa9773d6dac1",
+    "raw/listing.xml": "965250748b07dbeb7cf68032d75ac9d126a4a001c1328181846c2248ef18b379",
+    "raw/product.xml": "188302c4521fdf51ccc5d07a0ac75e40dc42b94c1c0b10301825b7bd764c597e",
+    "raw/tile.xml": "549903a2a55f9dd9dc6319065f9f8163e803e342028af00361549bfa8590f912",
+    "requests.json": "918ad71bdd5befe44e4e898d3c00b4c0f1f6af859fbf89a446803d4039aa652e"
+  },
+  "satellite_pixel_reads": 0,
+  "resources": {
+    "logical_cpu_count": 11,
+    "machine_ram_gib": 18.0,
+    "worker_peak_rss_mib_sampled": 59.7,
+    "worker_high_water_rss_mib": 64.59,
+    "minimum_available_gib_sampled": 3.24,
+    "elapsed_seconds": 1.78,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 0,
+    "warp_memory_mib": 0,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}
