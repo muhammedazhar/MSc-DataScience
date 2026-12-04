@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "command": "download",
+  "artifact_sha256": {
+    "download.json": "75bdb2815022d355c64b36237fa72c6eebfc286b13dd4fe9198af8e2a519b233"
+  },
+  "satellite_pixel_reads": 0,
+  "resources": {
+    "logical_cpu_count": 11,
+    "machine_ram_gib": 18.0,
+    "worker_peak_rss_mib_sampled": 70.4,
+    "worker_high_water_rss_mib": 70.41,
+    "minimum_available_gib_sampled": 3.05,
+    "elapsed_seconds": 36.37,
+    "worker_limit_mib": 512,
+    "minimum_available_gib_limit": 1.5,
+    "runtime_limit_seconds": 300,
+    "workers": 1,
+    "native_thread_limit": 1,
+    "nice_increment": 10,
+    "gdal_cache_mib": 0,
+    "warp_memory_mib": 0,
+    "gpu_used": false,
+    "monitor_interval_seconds": 0.25
+  }
+}
