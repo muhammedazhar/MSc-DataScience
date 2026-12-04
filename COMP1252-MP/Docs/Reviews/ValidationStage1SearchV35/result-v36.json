@@ -1,0 +1,322 @@
+{
+  "schema_version": 36,
+  "status": "stage_1_candidate_selected_for_stage_2",
+  "stage_2_ready_case_ids": [
+    "site-09"
+  ],
+  "site_id": "site-09",
+  "group_id": "group-faa31cc6bc71cba37762",
+  "event_id": "event-1ee8b8a224bc94cafa9c",
+  "site": {
+    "site_id": "site-09",
+    "event_id": "event-1ee8b8a224bc94cafa9c",
+    "group_id": "group-faa31cc6bc71cba37762",
+    "tile": "36UXA",
+    "annotation_date": "2018-06-21",
+    "annotation_flags": [],
+    "blockers": [],
+    "control_opportunity": {
+      "row": 2,
+      "col": 2,
+      "width": 16,
+      "height": 16,
+      "pixels": 256,
+      "bounds": [
+        621980.0,
+        5564040.0,
+        622140.0,
+        5564200.0
+      ],
+      "crs": "EPSG:32636",
+      "context_bounds": [
+        621960.0,
+        5564020.0,
+        622160.0,
+        5564220.0
+      ],
+      "context_width": 20,
+      "context_height": 20,
+      "context_pixels": 400,
+      "context_radius_pixels": 2,
+      "catalogue_exclusion_margin_metres": 20,
+      "control_class_status": "unreviewed",
+      "pixel_qa_status": "unassessed",
+      "independent_site": false,
+      "evaluation_approved": false
+    },
+    "anchor_pixels": 120,
+    "positive_target_pixels": 120,
+    "positive_interior_pixels": 49,
+    "anchor_two_pixel_context_inside_crop": true,
+    "positive_interior_sha256": "e97e67b715b189da40b3c7a119c3010c728140ddb4e068fd1c099e4cd1ebd64e",
+    "disposition": "eligible_outside_bounded_roster",
+    "split": "validation",
+    "grid": {
+      "crs": "EPSG:32636",
+      "transform": [
+        10.0,
+        0.0,
+        621960.0,
+        0.0,
+        -10.0,
+        5564220.0
+      ],
+      "width": 64,
+      "height": 64,
+      "bounds": [
+        621960.0,
+        5563580.0,
+        622600.0,
+        5564220.0
+      ]
+    },
+    "qa_context_bounds": [
+      620760.0,
+      5562380.0,
+      623800.0,
+      5565420.0
+    ],
+    "event_bounds": [
+      622242.2983201484,
+      5563786.049846521,
+      622356.3067749807,
+      5563981.481584423
+    ],
+    "frozen_group_footprint_bounds": [
+      621957.4465674693,
+      5563548.2900609495,
+      622637.4465674693,
+      5564228.2900609495
+    ],
+    "core_bounds_wgs84": [
+      34.70932494852343,
+      50.21168438582086,
+      34.7184972755251,
+      50.217570080381165
+    ],
+    "qa_context_bounds_wgs84": [
+      34.692132641068575,
+      50.20064697285176,
+      34.73570119706185,
+      50.22860402024805
+    ],
+    "comparison_start_inclusive": "2018-05-22",
+    "comparison_end_inclusive": "2018-07-01",
+    "reference_start_inclusive": "2018-05-22",
+    "reference_end_inclusive": "2018-08-05",
+    "post_date": "2018-06-21",
+    "post_date_role": "reference release anchor only",
+    "temporal_source_ids": [
+      "36UXA_time-dependent"
+    ],
+    "native_grid_scene_id": "S2A_MSIL1C_20180731T083601_N0206_R064_T36UXA_20180731T110233",
+    "native_grid_bounds": [
+      600000.0,
+      5490240.0,
+      709800.0,
+      5600040.0
+    ],
+    "context_event_ids": [
+      "event-1434a16a795aaeab7156",
+      "event-1ee8b8a224bc94cafa9c",
+      "event-817afc5378b7d771aceb"
+    ],
+    "prior_temporal_context_event_ids": [],
+    "eroded_support_pixels": 49
+  },
+  "control": {
+    "row": 2,
+    "col": 46,
+    "width": 12,
+    "height": 12,
+    "pixels": 144,
+    "bounds": [
+      622420.0,
+      5564080.0,
+      622540.0,
+      5564200.0
+    ],
+    "crs": "EPSG:32636",
+    "context_bounds": [
+      622400.0,
+      5564060.0,
+      622560.0,
+      5564220.0
+    ],
+    "context_width": 16,
+    "context_height": 16,
+    "context_pixels": 256,
+    "context_radius_pixels": 2,
+    "catalogue_exclusion_margin_metres": 20,
+    "control_class_status": "unreviewed",
+    "pixel_qa_status": "unassessed",
+    "independent_site": false,
+    "evaluation_approved": false
+  },
+  "sentinel_pair": {
+    "pre_date": "2018-06-01",
+    "post_date": "2018-06-21",
+    "pre_scene_id": "S2A_MSIL1C_20180601T083651_N0206_R064_T36UXA_20180601T105454",
+    "post_scene_id": "S2A_MSIL1C_20180621T083651_N0206_R064_T36UXA_20180621T105649",
+    "interval_days": 20,
+    "relative_orbit": 64,
+    "processing_baseline": "02.06",
+    "catalogue_cloud_percent": [
+      0,
+      0
+    ],
+    "later_metadata_scene_ids": [
+      "S2B_MSIL1C_20180626T083559_N0206_R064_T36UXA_20180626T105145",
+      "S2A_MSIL1C_20180701T083601_N0206_R064_T36UXA_20180701T104347",
+      "S2B_MSIL1C_20180706T083559_N0206_R064_T36UXA_20180706T123246",
+      "S2B_MSIL1C_20180716T084009_N0206_R064_T36UXA_20180716T122805",
+      "S2A_MSIL1C_20180721T083601_N0206_R064_T36UXA_20180721T105541",
+      "S2B_MSIL1C_20180726T084009_N0206_R064_T36UXA_20180726T104227",
+      "S2A_MSIL1C_20180731T083601_N0206_R064_T36UXA_20180731T110233",
+      "S2B_MSIL1C_20180805T083559_N0206_R064_T36UXA_20180805T123757"
+    ],
+    "stable_only_earlier_scene_options": [
+      {
+        "date": "2018-05-22",
+        "scene_id": "S2A_MSIL1C_20180522T083601_N0206_R064_T36UXA_20180522T105656"
+      }
+    ],
+    "site_id": "site-09",
+    "group_id": "group-faa31cc6bc71cba37762",
+    "sentinel_minus_landsat_before_days": 5,
+    "sentinel_minus_landsat_after_days": -39,
+    "date_gap_notes": {
+      "before": "landsat_earlier",
+      "after": "landsat_later",
+      "basis": "UTC date comparison. Same-day endpoints may differ in acquisition time."
+    },
+    "score": [
+      0,
+      1,
+      5,
+      39,
+      0,
+      20,
+      "S2A_MSIL1C_20180601T083651_N0206_R064_T36UXA_20180601T105454",
+      "S2A_MSIL1C_20180621T083651_N0206_R064_T36UXA_20180621T105649"
+    ],
+    "endpoints": {
+      "before": {
+        "item_id": "S2A_36UXA_20180601_0_L1C",
+        "item_sha256": "88e295c5d4b859b6d087d68cbfee36a33a082cdbc4c22d8fa34deb6856ce0914",
+        "catalogue_time_utc": "2018-06-01T08:42:45.630000Z",
+        "raw_page": {
+          "path": "Docs/Reviews/ValidationStage1SearchV35/sentinel/catalogue/site-09/raw/page-01.json",
+          "sha256": "4a62b696d7e8089241aeaf4036ac0dd0946ed361ccb19fc48be642f708254a6f"
+        }
+      },
+      "after": {
+        "item_id": "S2A_36UXA_20180621_0_L1C",
+        "item_sha256": "60358f382e934fcf6bca60d080bc8887df9de531de6bf4e0ee15dfb2daa2fc4e",
+        "catalogue_time_utc": "2018-06-21T08:36:46.458000Z",
+        "raw_page": {
+          "path": "Docs/Reviews/ValidationStage1SearchV35/sentinel/catalogue/site-09/raw/page-01.json",
+          "sha256": "4a62b696d7e8089241aeaf4036ac0dd0946ed361ccb19fc48be642f708254a6f"
+        }
+      }
+    }
+  },
+  "earlier_control_observation_lead": {
+    "date": "2018-05-22",
+    "scene_id": "S2A_MSIL1C_20180522T083601_N0206_R064_T36UXA_20180522T105656",
+    "item_id": "S2A_36UXA_20180522_0_L1C",
+    "item_sha256": "a1b9332af63bddf655cd56f367db69d50c2f9acc1cb6734c4eb3078df5c63c78",
+    "catalogue_cloud_percent": 40.5023,
+    "raw_page": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/sentinel/catalogue/site-09/raw/page-01.json",
+      "sha256": "4a62b696d7e8089241aeaf4036ac0dd0946ed361ccb19fc48be642f708254a6f"
+    }
+  },
+  "site15_status": "no_coherent_transition_control_unresolved",
+  "manual_exposed_group_ids": [
+    "group-0d4c6841d965abf62969",
+    "group-0dd86fabc23ecd52c606",
+    "group-31678e7ebbac75b69d80",
+    "group-45f0c39e787ca8622918",
+    "group-594ecdcf428fc819f662",
+    "group-646504159ec8034a1565",
+    "group-649475dd5c798f778987",
+    "group-6bef49e5258e9f579324",
+    "group-96c27871459d03c08bcc",
+    "group-a177948c08d55f377549",
+    "group-a85fa2022a25e1a72e2c",
+    "group-c1c9dc8e308782fcc260",
+    "group-c4f441ae55f683f915fa",
+    "group-d75dc0544bf1a0e519ad",
+    "group-faa31cc6bc71cba37762",
+    "group-fc6c1169dafd8f14645f",
+    "group-fcc40a27555bfbdb9f67"
+  ],
+  "unreviewed_group_metadata": [
+    {
+      "group_id": "group-c9f42c2e8cda2d638544",
+      "best_tier1_metadata_site_id": "site-29",
+      "minimum_maximum_pair_scene_cloud_percent": 49.57
+    },
+    {
+      "group_id": "group-2bd8cabc1e40523db92f",
+      "best_tier1_metadata_site_id": "site-11",
+      "minimum_maximum_pair_scene_cloud_percent": 71.96
+    },
+    {
+      "group_id": "group-39a6ef5f87367c9d5722",
+      "best_tier1_metadata_site_id": "site-05",
+      "minimum_maximum_pair_scene_cloud_percent": 71.96
+    },
+    {
+      "group_id": "group-5891bafbec8c19a07e4f",
+      "best_tier1_metadata_site_id": "site-08",
+      "minimum_maximum_pair_scene_cloud_percent": 71.96
+    },
+    {
+      "group_id": "group-58c8214410b5de7faec0",
+      "best_tier1_metadata_site_id": "site-12",
+      "minimum_maximum_pair_scene_cloud_percent": 71.96
+    },
+    {
+      "group_id": "group-af07e3eb3bd273b4056f",
+      "best_tier1_metadata_site_id": null,
+      "minimum_maximum_pair_scene_cloud_percent": null
+    },
+    {
+      "group_id": "group-f371dfc127137992adf9",
+      "best_tier1_metadata_site_id": null,
+      "minimum_maximum_pair_scene_cloud_percent": null
+    }
+  ],
+  "native_preflight_executed": false,
+  "full_sentinel_scene_downloaded": false,
+  "labels_approved": 0,
+  "first_visible_deforestation_interval": null,
+  "evidence": {
+    "prior_stage_1": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/result.json",
+      "sha256": "16b4bb4e93bee07286c095c9e5a8b9e7fd9dcf9bcfd9b7e21dd6e52c93646a40"
+    },
+    "site15_review": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/candidates/site-15/review.json",
+      "sha256": "ce8584907a6671411b93d82232cdbaae77e9e6dc5f0bdadf3c9c9ceee7ee205e"
+    },
+    "original_control_radar": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/candidates/site-09/radar-control-v36.json",
+      "sha256": "4f3f8a81b513943891043d613dd783c90abf9fe6b4cd5a944f7e8c84fb1cbf08"
+    },
+    "alternate_search": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/candidates/site-09/radar-alternate-v36.json",
+      "sha256": "b1a8da49286b9a155daca5f92c54ade2c70c7d9832fe9dd66f3b458d3f6702db"
+    },
+    "alternate_optical_protocol": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/candidates/site-09/alternate-optical-v36/site-09.json",
+      "sha256": "b31d389331176171b665017ee0174223cc1f9441abc40176cb611e6e0efdf864"
+    },
+    "alternate_optical_review": {
+      "path": "Docs/Reviews/ValidationStage1SearchV35/candidates/site-09/alternate-optical-v36/review.json",
+      "sha256": "47e553849bda8c40da997553539044ecc52701eb61c2b299e561103db71430b0"
+    }
+  }
+}

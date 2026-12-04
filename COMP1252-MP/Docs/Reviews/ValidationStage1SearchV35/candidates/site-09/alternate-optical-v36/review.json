@@ -1,0 +1,67 @@
+{
+  "schema_version": 36,
+  "site_id": "site-09",
+  "group_id": "group-faa31cc6bc71cba37762",
+  "event_id": "event-1ee8b8a224bc94cafa9c",
+  "status": "plausible_target_and_alternate_control_for_stage_2",
+  "reviewers": 2,
+  "view_order": [
+    "landsat-plain.png",
+    "landsat-outlined.png"
+  ],
+  "view_sha256": {
+    "landsat-plain.png": "653f5e23f39c324e9cb91817d2bb8085f9d7bd7c56792af56a6588224e9f99d2",
+    "landsat-outlined.png": "ef193ebfe987f42b26034a5ba3eb5f8fec4dd026ebeaca468daa0ed2900fb503"
+  },
+  "observations": [
+    {
+      "date": "2018-05-27",
+      "target": "Much of the target follows a dark wooded-looking strip. A pale patch beside the western notch and mixed edges leave earlier continuous forest unconfirmed.",
+      "control": "The alternate square is within a dark mottled northeastern block. Local edge colours vary."
+    },
+    {
+      "date": "2018-07-30",
+      "target": "A conspicuous lighter L-shaped opening follows much of the target. Surrounding features broadly align.",
+      "control": "The alternate square remains within the same dark block. No conspicuous opening or abrupt tonal split crosses the square."
+    }
+  ],
+  "decision": "Dated optics and the annual radar classification support a plausible stable control for Stage 2. Exact canopy over its context and the appearance of both Sentinel-2 endpoints remain unverified.",
+  "alternate_control": {
+    "row": 2,
+    "col": 46,
+    "width": 12,
+    "height": 12,
+    "pixels": 144,
+    "bounds": [
+      622420.0,
+      5564080.0,
+      622540.0,
+      5564200.0
+    ],
+    "crs": "EPSG:32636",
+    "context_bounds": [
+      622400.0,
+      5564060.0,
+      622560.0,
+      5564220.0
+    ],
+    "context_width": 16,
+    "context_height": 16,
+    "context_pixels": 256,
+    "context_radius_pixels": 2,
+    "catalogue_exclusion_margin_metres": 20,
+    "control_class_status": "unreviewed",
+    "pixel_qa_status": "unassessed",
+    "independent_site": false,
+    "evaluation_approved": false
+  },
+  "evidence_sha256": {
+    "site-09.json": "b31d389331176171b665017ee0174223cc1f9441abc40176cb611e6e0efdf864",
+    "packet.json": "0e2f3a129008b2c222b89e277ca362433998dbeb9c0787373105dbe901d7688f",
+    "metadata.json": "609a292387e8086f8bc52707ad86bafdbdc90a5201f7c218e8c009f3f6971c7a",
+    "verification.json": "e62afc0476cab0f5960090cf88b717204f20731a2e069dc2bc3577126c3826b4"
+  },
+  "suitable_for_stage_2": true,
+  "labels_approved": 0,
+  "first_visible_deforestation_interval": null
+}

@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "schema_version": 36,
+  "stage_2_ready_case_ids": [
+    "site-09"
+  ],
+  "labels_approved": 0,
+  "tests_passed": 394,
+  "test_metadata_sha256": "3dba55589dfa1037e7398d8bc7d517eba5974fae7d4785f43dd10c75aa36d7f6",
+  "evidence_sha256": {
+    "wave-03.json": "e3d187d0348c8094b53ee49b29a9d7e7e74f2ebd94ba6c1a9b22bd2a7894662f",
+    "reference_access_wave03.json": "b706a465b4881df1f07146fccf964caf2a542343f1199036cbec7de78ef185ec",
+    "candidate_protocols/site-15.json": "56d9189cd518e79bc2628c8628638664944ede81acb751a7f1ec48004084a828",
+    "result-v36.json": "852602b4ac56199ffdb8b91dea76a86b711f423b0ad2cbf1731b793539eec168",
+    "candidates/site-15/metadata.json": "2f8e64175812d54ea4411397482b624abe7ac0a7cc56638926392bd425913e11",
+    "candidates/site-15/packet.json": "d8c32c4917267c8754a8f0d2b1ee8e2b2ca68c1ad72599c0cee66a82104f862e",
+    "candidates/site-15/review.json": "ce8584907a6671411b93d82232cdbaae77e9e6dc5f0bdadf3c9c9ceee7ee205e",
+    "candidates/site-15/verification.json": "fd213ffb3b23b9ce2d675f287ca613e92467a86a3b449b710b250c58eb5eb16b",
+    "candidates/site-09/radar-alternate-metadata-v36.json": "b3a497300e81d0a667333ec8f460158fd8dd1f7b951acc48a8a6b9ef6086284b",
+    "candidates/site-09/radar-alternate-protocol-v36.json": "6c168952413aa8e9fe490eedd9340420f50ddc50c4c46d3724292b9ea8d5383c",
+    "candidates/site-09/radar-alternate-replay-v36.json": "3809ae0440bd74f95e2fba72c98ea76b582c6249cb9cee7084345997545393e3",
+    "candidates/site-09/radar-alternate-v36.json": "b1a8da49286b9a155daca5f92c54ade2c70c7d9832fe9dd66f3b458d3f6702db",
+    "candidates/site-09/radar-control-metadata-v36.json": "36c4c5fa452fc4a90db91f9a430f567e915bc4039622aa744957f28d0536cab0",
+    "candidates/site-09/radar-control-replay-v36.json": "934c989d8261ba95f6537096c56bbe5374cb85f886c32c037c4544261d0f4dd8",
+    "candidates/site-09/radar-control-v36.json": "4f3f8a81b513943891043d613dd783c90abf9fe6b4cd5a944f7e8c84fb1cbf08",
+    "candidates/site-09/radar-metadata-v36.json": "5c853ac2e8e65e980003bf9e29b87fc3b728b0413cc91930df043f1e8b53b813",
+    "candidates/site-09/radar-protocol-v36.json": "0f33d5c55e5d5b278370661f1e5d788ac8591a4e459e377892d7e378fd1f045d",
+    "candidates/site-09/alternate-optical-v36/metadata.json": "609a292387e8086f8bc52707ad86bafdbdc90a5201f7c218e8c009f3f6971c7a",
+    "candidates/site-09/alternate-optical-v36/packet.json": "0e2f3a129008b2c222b89e277ca362433998dbeb9c0787373105dbe901d7688f",
+    "candidates/site-09/alternate-optical-v36/review.json": "47e553849bda8c40da997553539044ecc52701eb61c2b299e561103db71430b0",
+    "candidates/site-09/alternate-optical-v36/site-09.json": "b31d389331176171b665017ee0174223cc1f9441abc40176cb611e6e0efdf864",
+    "candidates/site-09/alternate-optical-v36/verification.json": "e62afc0476cab0f5960090cf88b717204f20731a2e069dc2bc3577126c3826b4"
+  },
+  "bounded_independent_assets_transferred_bytes": 14561,
+  "replays_verified": 4,
+  "worker_guards_verified": true
+}

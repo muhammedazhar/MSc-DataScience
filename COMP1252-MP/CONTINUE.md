@@ -5,7 +5,7 @@ status, then the latest handoff before edits. Commit every completed verified
 logical change with the handoff updated and push to the SAME branch. This entry
 point works for Codex, Gemini Antigravity or another agent without chat history.
 
-Current V36 stage 1 continuation:
+Completed V36 candidate selection for Stage 2:
 **`Docs/Handoffs/2026-11-27-stage1-site15-follow-up.md`**.
 V35 stage 1 search checkpoint:
 **`Docs/Handoffs/2026-11-25-stage1-held-out-search.md`**.
@@ -250,6 +250,15 @@ unresolved, and the sampled finer reference releases use 2012 or 2015
 captures. Eight groups remain unreviewed after this checkpoint. Use the
 16 exposed groups in the V35 result for future searches. Native
 Sentinel-2 metadata preflight and full scene acquisition are pending.
+
+V36 reviewed site-15 and kept it pending. Annual radar classes support
+a mixed disposition for the original site-09 control. The separate
+12 × 12 square at row 2, column 46 is forest-like in both dated Landsat
+views and lies within forest classifications on the 2017–2019 radar
+maps. Site-09 is nominated for Stage 2 using the fixed 1 and 21 June
+2018 Sentinel-2 pair. Use `result-v36.json` for the exact protocol and
+17 exposed groups. No native preflight, acquisition or approval is
+recorded at this checkpoint.
 
 Use one nice +10 CPU worker, native/Torch threads 1, no GPU, unchanged
 `validate_sample.run_guarded`, 512 MiB RSS and 1.5 GiB available-system-memory

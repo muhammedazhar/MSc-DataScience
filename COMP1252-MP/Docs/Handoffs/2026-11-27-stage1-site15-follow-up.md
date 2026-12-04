@@ -1,5 +1,8 @@
 # Stage 1 follow-up on the site-15 reference pair
 
+Stage 1 has produced one viable candidate for Stage 2. Site-09 uses the
+separate 12 × 12 control at row 2, column 46.
+
 Continue on `codex/curated-deforestation-pilot` and push verified
 checkpoints to that branch. The [V35 result](../Reviews/ValidationStage1SearchV35/result.json)
 retains six reviewed cases and eight untouched groups. The
@@ -81,4 +84,30 @@ fixes the separate control and reuses the two verified V35 Landsat
 crops for review without another download. The
 [packet](../Reviews/ValidationStage1SearchV35/candidates/site-09/alternate-optical-v36/packet.json)
 and [replay](../Reviews/ValidationStage1SearchV35/candidates/site-09/alternate-optical-v36/verification.json)
-bind the alternate views. Optical review is pending.
+bind the alternate views.
+
+## Stage 2 nomination
+
+Both reviewers saw a plausible opening over much of the target in the
+30 July Landsat view. The 27 May view shows a mostly dark, wooded-looking
+strip, with an existing pale patch beside its western notch and some
+mixed edges. The separate control stays in the same dark, mottled block
+on both dates. There is no conspicuous opening or abrupt tonal boundary
+across the square. Coarse sampling and context-edge colour variation
+leave exact canopy class unconfirmed.
+
+The [stage result](../Reviews/ValidationStage1SearchV35/result-v36.json)
+fixes the original site-09 crop and target, the separate control and the
+Sentinel-2 observations from 1 June and 21 June 2018. The archived
+22 May observation is a possible earlier control date. The May and
+July Landsat views straddle the Sentinel-2 pair. The actual appearance
+on 1 and 21 June still needs inspection. Verify native Level-1C metadata
+and the actual Sentinel-2 crop in Stage 2. Forest labels and the
+first-visible interval remain pending.
+
+The seven untouched groups remain in the inventory. The site-15 review
+adds one exposed group, bringing the total to 17. No full Sentinel-2
+scene was transferred. This checkpoint transferred 14,561 bytes of
+bounded independent previews and radar crops. All 394 tests passed.
+The [integrity record](../Reviews/ValidationStage1SearchV35/final-integrity-v36.json)
+binds the reports, exact source bytes and offline replays.
